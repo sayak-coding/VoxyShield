@@ -1,0 +1,47 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment — NEVER commit this
+.env
+.env.prod
+.env.local
+
+# ML model weights (large files — upload separately)
+backend/ml_weights/*.pt
+backend/ml_weights/*.pkl
+backend/ml_weights/*.png
+
+# Training data (very large)
+ml_training/data/
+ml_training/downloads/
+ml_training/reports/
+ml_training/processed/
+
+# Node modules
+frontend/node_modules/
+frontend/dist/
+
+# Docker volumes
+.docker/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite

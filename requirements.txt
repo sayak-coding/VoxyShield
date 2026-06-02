@@ -1,0 +1,3 @@
+pip install torch librosa scikit-learn joblib numpy scipy matplotlib tqdm gtts TTS datasets soundfile kaggle
+pip install  torchaudio  
+pip install TTS gtts pyttsx3 requests tqdm soundfile
